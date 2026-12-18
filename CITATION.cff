@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "NIFTY 50: ML Direction Forecasting and Moving-Average Backtest"
+abstract: "Walk-forward classifiers on technical features for NIFTY 50 direction with Pesaran-Timmermann testing, plus a cost-aware moving-average crossover backtest and Plotly risk dashboard."
+authors:
+  - family-names: Agarwal
+    given-names: Dhairya
+    affiliation: "BITS Pilani, Hyderabad Campus"
+date-released: 2026-12-18
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/YOUR_USERNAME/"
+keywords:
+  - algorithmic trading
+  - backtesting
+  - scikit-learn
+  - NIFTY 50
+  - walk-forward validation
